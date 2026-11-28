@@ -1,0 +1,7 @@
+Labo Expresso - version installable (PWA)
+
+1. Héberge ce dossier tel quel sur une adresse https (Netlify Drop, GitHub Pages, ou tout hébergement statique).
+2. Ouvre l'adresse sur ton téléphone.
+   - Android (Chrome) : menu, puis « Installer l'application ».
+   - iPhone (Safari) : Partager, puis « Sur l'écran d'accueil ».
+3. Après la première ouverture, l'appli fonctionne hors ligne.
